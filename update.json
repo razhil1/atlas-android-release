@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/razhil1/atlas-android-release/releases/download/v1.0.0/AtlasTrading-v1.0.0.apk",
-  "sha256": "6884583e523d866f779ef0a6529c696a1814b9ca77e46103f57e7587f981c116",
-  "notes": "Atlas Trading v1.0.0. Demo first. Risk always. Android will ask you to tap Install; your journal and checklist stay.",
-  "releasedAt": "2026-12-29T13:04:21Z"
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/razhil1/atlas-android-release/releases/download/v1.1.0/AtlasTrading-v1.1.0.apk",
+  "sha256": "e42cdd52e3a53cdcb02c850f2665995844838a777dcdfe93ad94cd9ee78b4d2c",
+  "notes": "Atlas Trading v1.1.0. Demo first. Risk always. Android will ask you to tap Install; your journal and checklist stay.",
+  "releasedAt": "2026-12-30T00:08:38Z"
 }
